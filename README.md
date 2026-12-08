@@ -1,10 +1,6 @@
 <h1 align="center"> Hi there, 👋 I'm <a href="https://www.linkedin.com/in/raveemgouda97">Raveem Gouda</a></h1>
 
 <!--
-**Raveem13/Raveem13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
@@ -14,9 +10,10 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-- 🏢 I’ve worked in Capgemini India, AMD - Xilinx India
+- 🏢 I’ve worked at Capgemini India, AMD - Xilinx India
 - 🎓 I've studied B.E. in Electronics & Communication Engineering at BIT, Bangalore, and M.Tech. in Embedded Systems at N.I.E.L.I.T Calicut.
 - 🧑🏽‍💻 I write code in C, C++, Python, JavaScript, Assembly, Verilog, and Rust.
+- 🏆 Global Rank #1 @ <a href=https://hdlbits.01xz.net/wiki/Special:VlgStats/A88A3570639E11F4>HDLBits</a> & <a href=https://siliconsprint.com/dashboard> SiliconSprint</a> | Digital Design Engineer Specializing in FPGA/ASIC design, RTL verification, and computer architecture. Turning complex logic into hardware.
 - 👯 I’m looking for opportunities where I can significantly contribute to the organization's growth.
 
 <!--  ![](https://leetcard.jacoblin.cool/raveemKG?animation=false) -->
